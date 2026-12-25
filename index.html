@@ -138,8 +138,8 @@
         <table><thead>
             <tr>
                 <th>No.</th>
-                <th>Time</th>
                 <th>Since previous</th>
+                <th>Time</th>
             </tr>
         </thead><tbody id="newest"></tbody></table></section>
     <section>
@@ -147,8 +147,8 @@
         <table><thead>
             <tr>
                 <th>No.</th>
-                <th>Time</th>
                 <th>Since previous</th>
+                <th>Time</th>
             </tr>
         </thead><tbody id="longest"></tbody></table>
     </section>
@@ -172,8 +172,8 @@
         return a.map(m=>
             `<tr>
                 <td>${m.n}</td>
-                <td>${fmt(m.at)}</td>
                 <td>${fmt(m.gap)}</td>
+                <td>${fmt(m.at)}</td>
                 </tr>`
         ).join('')
     }
